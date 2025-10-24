@@ -3,6 +3,10 @@
   "WorkspaceRootPath": "C:\\Users\\hp\\Desktop\\Student\\Lab_06.1.it\\",
   "Documents": [
     {
+      "AbsoluteMoniker": "D:0:0:{DD9A6CE1-58AA-AFBE-82A9-5EEBA4F2CD1B}|UnitTest7\\UnitTest7.vcxproj|C:\\Users\\hp\\Desktop\\Student\\Lab_06.1.it\\UnitTest7\\UnitTest7.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{DD9A6CE1-58AA-AFBE-82A9-5EEBA4F2CD1B}|UnitTest7\\UnitTest7.vcxproj|solutionrelative:UnitTest7\\UnitTest7.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{E461D0DB-0118-4695-A27B-158E77ABDA3A}|Lab_06.1.it\\Lab_06.1.it.vcxproj|C:\\Users\\hp\\Desktop\\Student\\Lab_06.1.it\\Lab_06.1.it\\Lab_06.1.it.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
       "RelativeMoniker": "D:0:0:{E461D0DB-0118-4695-A27B-158E77ABDA3A}|Lab_06.1.it\\Lab_06.1.it.vcxproj|solutionrelative:Lab_06.1.it\\Lab_06.1.it.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
     }
@@ -19,12 +23,25 @@
             {
               "$type": "Document",
               "DocumentIndex": 0,
+              "Title": "UnitTest7.cpp",
+              "DocumentMoniker": "C:\\Users\\hp\\Desktop\\Student\\Lab_06.1.it\\UnitTest7\\UnitTest7.cpp",
+              "RelativeDocumentMoniker": "UnitTest7\\UnitTest7.cpp",
+              "ToolTip": "C:\\Users\\hp\\Desktop\\Student\\Lab_06.1.it\\UnitTest7\\UnitTest7.cpp",
+              "RelativeToolTip": "UnitTest7\\UnitTest7.cpp",
+              "ViewState": "AgIAAAcAAAAAAAAAAADwvx0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-10-24T09:37:39.684Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
               "Title": "Lab_06.1.it.cpp",
               "DocumentMoniker": "C:\\Users\\hp\\Desktop\\Student\\Lab_06.1.it\\Lab_06.1.it\\Lab_06.1.it.cpp",
               "RelativeDocumentMoniker": "Lab_06.1.it\\Lab_06.1.it.cpp",
               "ToolTip": "C:\\Users\\hp\\Desktop\\Student\\Lab_06.1.it\\Lab_06.1.it\\Lab_06.1.it.cpp",
               "RelativeToolTip": "Lab_06.1.it\\Lab_06.1.it.cpp",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAADEAAAAsAAAAAAAAAA==",
+              "ViewState": "AgIAABkAAAAAAAAAAAAiwEkAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
               "WhenOpened": "2025-10-24T08:46:51.338Z",
               "EditorCaption": ""
